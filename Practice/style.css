@@ -1,0 +1,81 @@
+/* div{
+    background-color: blue;
+    display: block;
+}
+span{
+    background-color: rgb(94, 116, 116);
+    display: block;
+
+} */
+
+/* FlexBox */
+
+.container{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+    border: 10px solid black;
+    height: 90vh;
+    /* padding-top: 50vh; */
+    /* align-items: baseline; */
+    /* flex-wrap: wrap;
+    align-content: space-between; */
+    /* row-gap: 2em; */
+    /* column-gap: 2em;  */
+}
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+    
+} 
+#box1{
+    background-color: aquamarine;
+    /* align-self: flex-end; */
+    /* order: 1;   */
+    
+}
+#box2{
+    background-color: rgb(176, 104, 65);
+}
+#box3{
+    background-color: rgb(108, 94, 147);
+}
+#box4{
+    background-color: rgb(76, 155, 129);
+}
+
+/* h1 {
+    border: 2px solid black;
+}
+
+h2 {
+    border: 2px solid rgb(118, 25, 47);
+
+}
+
+h3 {
+    border: 2px solid rgb(92, 7, 167);
+
+}
+
+p {
+    border: 2px solid rgb(255, 0, 0);
+
+}
+.gap {
+    border: 50px solid crimson;
+}
+
+a { 
+    border: 2px solid cyan;
+}
+
+#loki {
+    width: 25rem;
+    height: 25rem;
+
+} */

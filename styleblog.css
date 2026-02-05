@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  /* to prevent overflows and have a predictable layout and no suprises in form of errors */
+    font-family: "FigTree", sans-serif;
+}
+body {
+    background-color: hsl(47, 88%, 63%);
+}
+
+.parent {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.illustration-article {
+    border: 1.5px solid black;
+    border-radius: 15px;
+    background-color: hsl(0, 0%, 100%);
+    max-width: 350px;
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    flex-direction: column;
+    justify-content: center;
+    padding: 25px;
+    /* box-shadow: 10px 10px 5px black; 
+    transition: 1s ease; */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* soft shadow */
+    transition: transform 0.6s ease, box-shadow 0.6s ease; /* smooth hover */
+
+}
+
+/* Hovering */
+.illustration-article:hover {
+    /* transform: rotate(360deg); */
+    transform: rotate(5deg) scale(1.05); /* slight rotation + grow */
+    box-shadow: 10px 15px 25px rgba(0,0,0,0.5); /* deeper shadow */
+    background-color: hsl(51, 100%, 77%);
+    /* cursor: pointer; */
+}
+
+figure img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.card-title {
+    background-color: hsl(47, 88%, 63%);
+    padding: 5px;
+    width: 5em;
+    border-radius: 5px;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px 10px 0px;
+}
+
+.pub-time {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.sub-title {
+    font-size: 1em;
+    font-weight: bolder;
+}
+
+.description {
+    /* white-space: pre-wrap; */
+    padding: 15px 15px 15px 0px;
+    color: hsl(0, 0%, 42%);
+    font-size: 15px;
+    /* line-height: 1.5; */
+
+}
+
+
+footer {
+    display: flex;
+    align-items: center;
+    
+}
+.pic {
+    width: 1.5em;
+    height: 1.5em;
+}
+.name {
+    padding: 8px;
+    font-size: 12px;
+    font-weight: bolder;
+}

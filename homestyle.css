@@ -1,0 +1,27 @@
+* {
+    background: black;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+header {
+    margin-top: 30px;
+    /* position: fixed; */
+    padding: 1rem 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* z-index: 100; */
+}
+
+.logo {
+    font-size: 3em;
+    color:rgb(133, 204, 183)
+}
+
+nav a {
+    font-size: 1.5rem;
+    color: whitesmoke;
+    margin-left: 30px;
+
+}

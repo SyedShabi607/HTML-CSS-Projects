@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.t1 {
+    background-color: blueviolet;
+    border: 10px solid red;
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+/* .t2 { 
+    background-color: aquamarine;
+    border: 20px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+    margin: 20px;
+} */

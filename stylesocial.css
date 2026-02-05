@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    color: white;
+    min-height: 100vh;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.holder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    max-width: 350px;
+    width: 100%;
+
+    padding: 25px;
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 10px;
+}
+
+.holder img {
+    border-radius: 50%;
+    height: 5em;
+    width: 5em;
+}
+.name {
+    font-weight: 700;
+    font-size: 1.5em;
+    margin-top: 15px;
+}
+
+.country {
+    font-weight: 500;
+    font-size: 0.8em;
+    color: hsl(75, 94%, 57%);
+    margin-top: 5px;
+}
+
+.skills {
+    font-weight: 400;
+    font-size: 0.8em;
+    margin: 15px 0;
+}
+
+
+.sub-titles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 0.8em;
+    width: 100%;
+    max-width: 15em;
+
+    padding: 15px;
+    font-weight: bold;
+
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 10px;
+
+    margin: 8px 0;
+    text-decoration: none;
+    color: white;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sub-titles:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    cursor: pointer;
+}
+
+
